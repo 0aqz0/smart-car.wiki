@@ -11,3 +11,7 @@ Similar job has been done in one of my repositories [ros_learning_joy](https://g
 But it's written in C++. And I want to build this project in Python.
 
 The test version of remote control function is accomplished by three nodes: joy_receiver, joy_node, turtlesim_node.
+
+To run the test:
+
+> roslaunch smart_car turtle_joy_test.launch
