@@ -15,3 +15,4 @@ The test version of remote control function is accomplished by three nodes: joy_
 To run the test:
 
 > roslaunch smart_car turtle_joy_test.launch
+
