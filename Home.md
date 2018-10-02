@@ -16,3 +16,12 @@ To run the test:
 
 > roslaunch smart_car turtle_joy_test.launch
 
+Then you can move the turtle with the joystick:
+
+![photo](https://wx4.sinaimg.cn/mw690/007jahDFly1fv70exmpx0j30ds0f8gls.jpg)
+
+This is just a simple test to figure out if the joystick is configured correctly.
+
+My goal is to use the Xbox One wireless controller to control the car.
+
+In order to achieve this, I wrote a node named actuator_
