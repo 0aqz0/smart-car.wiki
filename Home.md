@@ -24,4 +24,5 @@ This is just a simple test to figure out if the joystick is configured correctly
 
 My goal is to use the Xbox One wireless controller to control the car.
 
-In order to achieve this, I wrote a node named actuator_
+In order to achieve this, I wrote a node named actuator_motor. This node can receive the message from the joy_node and control 4 motors to move around.
+
